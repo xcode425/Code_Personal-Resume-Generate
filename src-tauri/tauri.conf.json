@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Resume Agent Preview",
+  "version": "0.1.0",
+  "identifier": "com.xlstudio.resumeagent.preview",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Resume Agent — 界面预览",
+        "width": 1280,
+        "height": 850,
+        "minWidth": 1120,
+        "resizable": true,
+        "decorations": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": false
+  }
+}
